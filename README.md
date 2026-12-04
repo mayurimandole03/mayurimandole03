@@ -1,6 +1,6 @@
 # Hi there!  I'm Mayuri
 Third-Year B.Sc. Computer Science Student
-I'm passionate about technology, software development and learning new skills.
+Enthusiastic about exploring new technologies, developing software solutions, and continuously enhancing my technical skills."
 
 
 ## Tech Stack & Tools
@@ -8,7 +8,6 @@ I'm passionate about technology, software development and learning new skills.
 -**Languages:** Python, Java, C
 - **Web Development:** HTML, CSS, JavaScript
 - **Database:** PostgreSQL, SQL
-- **Tools:** Git, GitHub, VS Code
 
 
 ## Interests
