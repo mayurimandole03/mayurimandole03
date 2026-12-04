@@ -5,7 +5,7 @@ Enthusiastic about exploring new technologies, developing software solutions, an
 
 ## Tech Stack & Tools
 
--**Languages:** Python, Java, C
+- **Languages:** Python, Java, C
 - **Web Development:** HTML, CSS, JavaScript
 - **Database:** PostgreSQL, SQL
 
