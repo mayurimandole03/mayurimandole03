@@ -1,6 +1,6 @@
 # Hi there!  I'm Mayuri
 Third-Year B.Sc. Computer Science Student
-Enthusiastic about exploring new technologies, developing software solutions, and continuously enhancing my technical skills."
+Enthusiastic about exploring new technologies, developing software solutions, and continuously enhancing my technical skills.
 
 
 ## Tech Stack & Tools
